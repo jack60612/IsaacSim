@@ -23,7 +23,9 @@ import omni.kit.test
 class TestPipArchive(omni.kit.test.AsyncTestCase):
     """TestPipArchive implementation."""
 
-    async def test_startup_preserves_typing_aliases_and_lazy_pydantic_schemas(self) -> None:
+    async def test_startup_preserves_typing_aliases_and_lazy_pydantic_schemas(
+        self,
+    ) -> None:
         """Startup must not invalidate aliases already imported by another extension."""
         import typing_extensions
         from omni.pip.cloud import Extension
